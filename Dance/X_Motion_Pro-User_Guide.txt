@@ -1,0 +1,381 @@
+💜 X MOTION PRO v1.0 - USER GUIDE
+
+X Motion Pro combines an Animation Override (AO), dance playlists, group
+dancing, and Speed and Jump controls in one HUD.
+
+Animations are not included. Add your own AO and dance animations to get
+started. You can use the AO, dances, or both.
+
+
+🚀 1. QUICK START
+
+1- Find X Motion Pro in your inventory and Rez it on the floor.
+2- Right-click the HUD, select Edit, and open Contents.
+3- Drag your animations from inventory into the HUD's Contents.
+4- Open the matching notecard in Contents:
+   [X Motion Pro AO] for AO animations.
+   [X Motion Pro Dance] for dances.
+5- Add each animation's exact name beneath its heading, one per line. You can right click on the animation and click on Copy Name.
+6- Save the notecard and wait a moment for the HUD to update.
+7- Take the HUD and Add it.
+8- Turn on AO, or Play a Dance. Click Playlists and choose a playlist if you have more than one.
+
+Keep the two notecard names exactly as supplied, including the brackets.
+Copy animation names exactly from Contents, including spaces and punctuation.
+Adding a name to a notecard does not add the animation itself to the HUD.
+
+The HUD normally reloads after you save changes. If your lists do not update,
+open Settings > Tools > Reload. You do not need to reset the scripts.
+
+Pause any other AO that competes with X Motion Pro.
+
+
+🎛️ 2. HUD BUTTONS
+
+💜 X Studio logo
+Minimizes the HUD. Click the small circular logo to expand it again.
+
+🔘 AO power
+Turns your AO on or off. Purple means On; gray means Off.
+
+↔️ Arrows beside AO
+Change your selected Stand animation. While sitting, they change your Sit
+animation. While ground sitting, they change your ground-sit animation.
+
+▶️ Dance Play/Stop
+Starts the selected dance, or stops dancing for you and your invited guests.
+Stopping keeps the invitations so you can play again with the same group.
+
+↔️ Arrows beside Dance
+Play the previous or next dance in your current playlist. They also start
+playback if you were stopped.
+
+🎵 Playlists (list icon)
+Opens your playlists. Choose Dance lets you pick an individual dance from
+the current playlist.
+
+👥 Invite (person with plus)
+Opens invitations and dancer management.
+
+🔄 Sync (circular arrows)
+Stops and replays the current dance from the beginning for you and your
+accepted guests. Use this to restart the group together while dancing.
+
+⚙️ Settings (gear)
+Opens your animation choices, modes, Speed, Jump, and Tools.
+
+In menus, < goes back, > opens the next page, and Close closes the menu.
+For numbered lists, press the number beside the name you want.
+
+
+🚶 3. ADDING AO ANIMATIONS
+
+Open [X Motion Pro AO] in the HUD's Contents.
+Keep the supplied headings and add your animation names beneath the matching
+category. You can add more than one animation to a category.
+
+For example:
+
+[Standing]
+My Stand 1
+My Stand 2
+
+[Walking]
+My Walk
+
+These are example names. Replace them with the exact names of your own
+animations in Contents, then save the notecard.
+
+Available categories:
+
+[Standing]
+[Walking]
+[Running]
+[Sitting]
+[Sitting On Ground]
+[Crouching]
+[Crouch Walking]
+[Landing]
+[Soft Landing]
+[Standing Up]
+[Falling]
+[Flying Down]
+[Flying Up]
+[Flying]
+[Flying Slow]
+[Hovering]
+[Jumping]
+[Pre Jumping]
+[Turning Right]
+[Turning Left]
+[Typing]
+[Floating]
+[Swimming Forward]
+[Swimming Up]
+[Swimming Down]
+
+Leave categories you do not use empty. They use normal Second Life behavior
+unless another AO, seat, or animation is controlling that pose.
+
+Use non-looping animations for Landing, Soft Landing, Standing Up, and
+Pre Jumping. Keep each category heading only once.
+
+✅ Choose your animations
+Open Settings > Animations, choose a category, then select an animation.
+Use > to find categories or animations on later pages. Some menu names are
+shortened: Stand means Standing, and Sit Ground means Sitting On Ground.
+
+Water movement is detected automatically. Add animations to the Floating
+and Swimming categories if you want to use them.
+
+🔁 Stand Mode
+Open Settings > Stand Mode:
+- Cycle: changes Standing animations in notecard order.
+- Shuffle: changes to another Standing animation at random.
+- Repeat: keeps your selected Standing animation.
+
+Stand Time controls how often Cycle and Shuffle change animations.
+Choose 10, 20, 30, 45, 60, or 120 seconds.
+
+The default is Repeat. Choose Cycle or Shuffle for automatic changes.
+
+🪑 Sit AO
+In Settings, turn Sit AO off if a chair or furniture pose conflicts with your
+AO. Turn it on to use your selected Sitting animation.
+
+🪑 SitG AO
+In Settings, turn SitG AO on to hold your ground-sit pose while repositioning
+or turning. Add your preferred animation under [Sitting On Ground].
+Turn SitG AO off to return to regular movement poses.
+
+SitG AO does not seat you on furniture. It switches off when you change AO
+power, start dancing, detach, reset, or move to another region.
+
+
+🎵 4. ADDING DANCE PLAYLISTS
+
+Open [X Motion Pro Dance] in the HUD's Contents.
+Each heading in square brackets creates a playlist. Add your dance animation
+names below it, one per line.
+
+For example:
+
+[Favorites]
+My Dance 1
+My Dance 2
+
+[Chill]
+My Dance 3
+
+Replace the example names with the exact names of your dances in Contents.
+You can rename the supplied playlists and add more. Use short, different
+playlist names so they are easy to recognize in the menu.
+
+Keep each playlist heading only once. The same dance can appear in different
+playlists; you only need one copy of that animation in Contents.
+
+Save the notecard, wait for the update, then click Playlists and choose a
+playlist to start it. To pick a specific dance, open Choose Dance.
+
+X Motion Pro pauses its own AO while you dance and resumes it when you stop,
+if the AO was enabled. Other AOs may need to be paused separately.
+
+🔁 Dance Mode
+Open Settings > Dance Mode:
+- Cycle: plays dances in playlist order.
+- Shuffle: chooses another dance at random.
+- Repeat: replays the selected dance at the chosen interval.
+
+Dance Time controls when the next dance or repeat starts.
+Choose 15, 20, 30, 45, 60, or 120 seconds.
+
+The default is Cycle with a Dance Time of 60 seconds.
+
+
+👥 5. INVITING FRIENDS
+
+You can invite up to six guests, for seven dancers including you.
+Wear the HUD and keep your guests in the same region. Guests do not need
+this HUD or their own copies of your dance animations.
+
+👥 Invite someone nearby
+1- Click the Invite icon, then Invite Near.
+2- Find the person in the numbered list and press their number.
+3- Ask them to accept the animation permission request.
+
+Nearby shows up to nine nearest available residents within 96 metres, with
+display names and distances. If a display name is unavailable, it shows the
+username instead. Long names may be shortened.
+
+The bottom row is < / Refresh / Close.
+Refresh searches again. < returns to the invitation menu.
+
+🔎 Invite by name
+Choose Invite Name and paste the avatar's username or UUID.
+Use their username here, not their display name. They must be in your region.
+
+👥 Managing guests
+Dancers lists active and pending invitations. Select a person's number to
+remove them. Remove All ends every guest invitation and stops their dances.
+Use the Dance Stop button separately to stop your own dance.
+
+🔄 Stop and Sync
+Dance Stop stops the group but keeps invitations.
+Play starts the group again with the selected dance.
+While dancing, Sync stops and replays the current dance for the group without
+changing your playlist, selected dance, or invitations.
+
+Guests should pause any AO that competes with the dance. Animation loading
+and region conditions can affect how closely everyone appears synchronized.
+
+🚪 How a guest leaves
+They can press Leave Dance in their invitation menu, or type this in Nearby
+Chat while near the host:
+
+/77 leave
+
+The command works after they close the menu. It stops their dance and ends
+their invitation. Guests receive a private reminder when they join.
+Stay near the host when typing it; normal chat range is about 20 metres.
+
+If a guest is following more than one nearby X Motion Pro host, the command
+ends their invitations with those hosts within chat range.
+
+Detaching the host's HUD or moving it to another region ends guest sessions.
+Invite your friends again after travelling to another region.
+
+
+⚡ 6. SPEED AND RUN ANIMATION
+
+Open Settings > Speed.
+Choose a speed to enable boost. Normal turns it off.
+
+Available targets: 10, 20, 30, 40, 50, 60, and 70 m/s.
+Max selects the strongest available boost.
+
+Speed boost assists running, flying, and swimming. Regular ground walking
+is not boosted. Actual speeds vary with movement mode and region conditions.
+
+🏃 Use a different Run animation while boosted
+1- Add your running animations under [Running] in the AO notecard and save.
+2- Open Settings > Speed > Assign.
+3- Select the animation you want to use when running with boost enabled.
+4- Choose a Speed setting and run normally with the AO on.
+
+At Normal speed, your regular AO Run animation is used.
+Default inside Assign clears the separate boosted Run assignment.
+
+
+⬆️ 7. JUMP
+
+Open Settings > Jump and choose a height.
+Normal turns the extra jump boost off.
+
+Available heights: approximately 5, 10, 20, 30, 40, 50, 60, and 70 metres.
+Max selects the strongest available jump boost.
+
+Press your usual jump key once, such as E or Page Up. Holding it or pressing
+again while airborne does not keep adding more boost.
+
+Heights describe the approximate rise above where you take off. Actual
+results depend on Second Life physics and region conditions.
+
+
+⚙️ 8. CHAT AND DEFAULT SETTINGS
+
+💬 Chat
+In Settings, Chat turns animation-name messages on or off when you use the
+AO or Dance arrows. These messages are private to you.
+Setup errors and requested Tools reports can still appear with Chat off.
+
+↩️ Default
+Default on the main Settings menu restores:
+
+Sit AO: On
+SitG AO: Off
+Chat: Off
+Speed: Normal
+Jump: Normal
+Stand Mode: Repeat
+Stand Time: 30 seconds
+Dance Mode: Cycle
+Dance Time: 60 seconds
+
+Your animations, notecards, animation selections, boosted Run assignment,
+and guest invitations are kept. AO power stays as you set it. If you are
+already dancing, playback continues with the restored Dance Mode and Time.
+
+Most settings are remembered when you detach and wear the HUD again.
+Dancing does not restart automatically, and SitG AO starts off.
+Resetting all HUD scripts also restores the default settings above.
+
+
+🛠️ 9. TOOLS AND X STUDIO
+
+Open Settings > Tools:
+
+🔄 Reload
+Reads your saved notecards again. Use this if lists have not updated.
+
+📊 Catalog Info
+Shows how many valid AO and Dance entries were loaded. A dance used in two
+playlists counts in both playlists.
+
+📊 Memory
+Shows each script's used and free memory. You only need this for checking
+or troubleshooting; there is no need to watch it during normal use.
+It does not measure CPU use or tell you how many more animations will fit.
+
+Open Settings > X Studio to visit our Store or Marketplace.
+
+
+📋 10. NOTECARD RULES AND QUICK HELP
+
+📋 Notecard rules
+- Add the animation assets to the HUD's Contents first.
+- Put one exact animation name per line below its heading.
+- Keep AO headings unchanged. Dance playlist headings can be renamed.
+- Blank lines are fine.
+- Start instructions and decorative divider lines with //.
+- Keep the supplied configuration notecard names unchanged.
+
+For example, an instruction or divider must look like this:
+// Add your animations below.
+// ----------------------------------------
+
+❗ An import error mentions text before a heading
+Open the notecard named in the error and check the line number shown.
+Put animation names below a heading. Add // at the start of instructions
+or divider lines. Save the card and use Reload if needed.
+The last successfully loaded lists are kept if a new import fails.
+
+❗ No valid Stand animation, an empty list, or an animation not found
+Check that the animation is in Contents and that its name matches the
+notecard exactly. Save the card, then use Tools > Reload.
+If you only want dances, you can leave the AO categories empty and AO off.
+
+❓ Your pose looks wrong
+Pause other AOs. Check the selected category and animation.
+If the problem happens on furniture, try turning Sit AO off.
+
+❓ A guest is not dancing
+Check that they are in your region, accepted animation permission, and appear
+in Dancers. Start a playlist with dances in it and press Sync.
+If needed, remove their invitation and invite them again.
+
+❓ Speed or Jump feels different from the number shown
+The numbers are targets or approximate heights. Try a clear area and select
+Normal to return to standard movement.
+
+❓ Lists still show old animations
+Save your configuration notecards and use Settings > Tools > Reload.
+Check any error message and use Catalog Info to confirm the loaded counts.
+
+
+💜 11. SUPPORT
+
+Contact MstiqueX in Second Life for help.
+Tell us what you were doing and include any error message. Catalog Info or
+Memory reports can help if requested.
+
+Thank you for choosing X Studio.

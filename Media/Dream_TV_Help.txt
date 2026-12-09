@@ -1,0 +1,113 @@
+YUME DREAM TV - HELP  (v1.3, 2026-12-07)
+==================
+
+Everyone watching sees the same picture at the same moment. People who arrive late join at the right spot.
+
+GETTING STARTED
+---------------
+1. Rez the TV. If your parcel has media turned off, turn it on in About Land > Sound & Media.
+2. In your viewer, make sure media is on (Preferences > Sound & Media > Media: Enabled).
+3. Click the Home button on the frame bar to open the menu, or type /7 vids.
+
+THE MENU
+--------
+Top panel ...... What is playing now, the clock (Second Life time), and this Help.
+Your channels .. Your own playlists (Edit Channels, or the "vids" notecard). Click one to play its first video.
+Streaming ...... YouTube, Twitch, Vimeo and other services. Web lets you type any web address.
+Click the left or right edge of a row to scroll it.
+Picture panel .. Pictures from the TV's images folder, changing every few seconds.
+
+THE FRAME BAR
+-------------
+The buttons under the screen:
+  Power .......... Turns the screen black (off) or back on with the menu.
+  Menu ........... Opens the menu.
+  Prev / Next .... Previous or next video in the current channel (wraps around).
+  Play ........... Plays what was on last (also after Stop or Power) and resumes it if paused.
+                   (To play a link, use Web in the menu.)
+  Pause .......... Pauses for everyone; press again to resume.
+  Stop ........... Clears the screen (Play brings the video back where it stopped).
+  Mute ........... Turns the TV's sound off or on.
+  Brightness ..... Steps the brightness: normal, +10%, +25%, +40%, then back to normal.
+  Glow ........... Soft light around the TV while it plays.
+  Loop ........... On: the video plays again when it ends. Off: a channel moves on to its next video.
+  Fit ............ Fits the picture to the screen's shape.
+  Reload ......... Reloads the screen for everyone (if a picture freezes).
+  Lock ........... Only the owner can use the TV; the owner clicks it again to unlock.
+  Help ........... Shows help on the screen.
+A button that glows blue is switched on.
+While the TV is locked, only the owner can use the bar and the menu. The owner clicks Lock again (or types /7 unlock) to unlock.
+
+EDIT CHANNELS (owner)
+---------------------
+Click "Edit Channels" on the menu (or type /7 edit). Second Life asks whether to open a web page:
+open it. The page shows all your channels as text, in the same format as the "vids" notecard:
+  *CHANNEL NAME
+  https://link  description
+Add, rename or remove channels and links, then press Save. The TV updates at once.
+
+IMPORTANT: this page needs your viewer's BUILT-IN browser. In Preferences, turn on
+"Use the built-in browser" (Setup tab in the Second Life viewer). With an outside browser (Chrome, Safari...) the page does not work.
+
+Your edits are kept inside the TV. If you later change the "vids" notecard itself, the TV
+switches back to the notecard's list.
+
+SCREENSAVER
+-----------
+After 5 minutes with nothing playing, the screen shows the clock over a photo from
+the PHOTOS channel. Click the screen to get the menu back.
+
+CHAT COMMANDS (channel 7)
+-------------------------
+/7 play <link>   Play a YouTube, Twitch or video link, or show a web page
+/7 vids          Show the menu (also /7 home)
+/7 next          Next video in the channel
+/7 prev          Previous video in the channel
+/7 pause         Pause for everyone / play again
+/7 resume        Back to what was playing, unpaused
+/7 restart       Start the video again for everyone
+/7 stop          Clear the screen
+/7 mute          Sound off / on
+/7 bright 0-3    Brightness: 0 normal, 1 +10%, 2 +25%, 3 +40%
+/7 glow          Light on / off
+/7 loop          Loop on / off
+/7 fit           Fit the picture to the screen
+/7 reload        Reload the screen for everyone
+/7 lock          Owner only
+/7 unlock        Owner only
+/7 power         Turn the TV off or on
+/7 edit          Owner: edit the channels (sends you a private link)
+/7 debug         Owner: report every click on the bar and menu in chat (again = off)
+/7 help          Get this notecard
+/7 status        Show what is playing and the settings
+
+YOUR CHANNELS: THE "vids" NOTECARD
+----------------------------------
+Edit the notecard named "vids" inside the TV:
+  - A line starting with * begins a channel:      *CYBERPUNK
+  - Each line under it is a link, a space or tab, then an optional description:
+        https://www.youtube.com/watch?v=wE6QZuGQl1Q  Koi holograms over a plaza
+  - Lines starting with # and blank lines are ignored.
+  - *PHOTOS is a channel of picture links: clicking PHOTOS shows them as a slideshow
+    (a new photo every 30 seconds). The screensaver uses the same photos.
+Save the notecard; the menu shows your changes the next time it opens.
+
+GOOD TO KNOW
+------------
+- YouTube, Twitch, Vimeo and direct video links (.mp4, .webm) are synced for everyone.
+- Netflix, Prime Video, Disney+ and other paid services open their own site. Each person
+  must sign in themselves, they are not synced, and some may not play in Second Life.
+- Some YouTube videos do not allow playing outside YouTube; the screen says so.
+- Live streams play live, so they are always in sync.
+
+TROUBLESHOOTING
+---------------
+Black screen ........... Check that media is enabled in your viewer and on the parcel.
+                         Then type /7 reload.
+Picture but no sound ... Check your viewer's media volume, and that the TV is not muted.
+Out of sync ............ Type /7 reload; everyone rejoins at the right spot.
+Commands do nothing .... The TV may be locked. Ask the owner.
+Video won't play ....... The video may not allow embedding. Try another link.
+                         In a channel with Loop off, the TV skips to the next video.
+Aurora viewer .......... Do not run Aurora as administrator: media will not play.
+
